@@ -1,0 +1,5 @@
+{
+  "name": "AI Story Weaver",
+  "description": "An application that uses AI to generate illustrated children's stories based on user prompts, with customizable styles, length, and linguistic features.",
+  "requestFramePermissions": []
+}
